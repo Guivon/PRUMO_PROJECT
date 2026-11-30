@@ -1,0 +1,48 @@
+/* Cores principais do projeto */
+:root {
+    --project-color: #50c9a5; /* Substitua pela cor do seu projeto */
+    --project-background: #0d0d0d;
+    --project-text: #ffffff;
+}
+
+/* Inputs e selects */
+.form-control,
+.form-select {
+    background-color: var(--project-background);
+    color: var(--project-text);
+    border-color: var(--project-color);
+}
+
+/* Quando o usuário clica nos campos */
+.form-control:focus,s
+.form-select:focus {
+    background-color: var(--project-background);
+    color: var(--project-text);
+    border-color: var(--project-color);
+    outline: none;
+    box-shadow: 0 0 0 0.20rem rgba(80, 201, 165, 0.25);
+}
+
+/* Opções dentro dos selects */
+.form-control option,
+.form-select option {
+    background-color: var(--project-background);
+    color: var(--project-text);
+}
+
+/* Opção selecionada */
+.form-control option:checked,
+.form-select option:checked {
+    background-color: var(--project-color);
+    color: #000000;
+}
+
+/* Texto de placeholder */
+.form-control::placeholder {
+    color: #999999;
+}
+
+a{
+    text-decoration: none;
+    color: #50c9a5;
+}
