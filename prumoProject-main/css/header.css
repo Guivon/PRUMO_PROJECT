@@ -1,0 +1,8 @@
+header .navbar {
+    --bs-navbar-color: #3fbf94;
+    --bs-navbar-hover-color: #7be0bb;
+    --bs-navbar-active-color: #7be0bb;
+    --bs-navbar-brand-color: #3fbf94;
+    border-bottom: 1px solid #3fbf94;
+}
+header .nav-link.active { text-decoration: none; }

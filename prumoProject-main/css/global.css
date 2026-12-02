@@ -1,0 +1,42 @@
+/* (2- segunda ação) Aqui a gente vai organizar a logica de cores principais do site, vou me basear no site base */
+:root {
+    --verde: #3fbf94;
+    --bs-body-bg: #000;
+    --bs-body-color: var(--verde);
+    --bs-heading-color: var(--verde);
+    --bs-secondary-color: var(--verde);
+    --bs-border-color: var(--verde);
+    --bs-link-color-rgb: 63, 191, 148;
+    --bs-link-hover-color-rgb: 123, 224, 187;
+}
+
+/* A logica do root aqui é criar uma biblioteca de cores sempre funcionando como --nome: cor, acredito que tenha mais alguns outros usos */
+
+/* ALGUMAS REGRAS A MAIS: resumindo, suavizar o mouse, manter como base pra o body nossa cor de variavel texto ja escolhida e padronizar o padding */
+
+html { scroll-behavior: smooth; }
+main { padding: 24px 0; }
+.card { --bs-card-bg: #000; }
+
+/* Configurações customizadas para botões bootstrap */
+
+.btn-prumo {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 1rem 2rem;
+    border-radius: 8px;
+    background: #3fbf94;
+    color: #000;
+    font-weight: 600;
+    text-decoration: none;
+}
+.btn-prumo:hover { background: #7be0bb; color: #000; }
+
+.btn-solid.btn-icon.theme-secondary{
+    background-color: #3fbf94;
+}
+
+#enviar{
+    margin: 10px 0 10px 0;
+}
