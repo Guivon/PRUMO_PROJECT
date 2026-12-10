@@ -1,0 +1,42 @@
+/* A classe contraste-* vai na tag <html> (o script.js coloca) */
+html.contraste-amarelo { --ac-fundo: #000000; --ac-texto: #ffff00; }
+html.contraste-claro   { --ac-fundo: black; --ac-texto:white; }
+
+/* Fundos */
+html[class*="contraste-"] body,
+html[class*="contraste-"] .card,
+html[class*="contraste-"] .form-control,
+html[class*="contraste-"] .drawer,
+html[class*="contraste-"] .alert,
+html[class*="contraste-"] footer {
+    background: var(--ac-fundo);
+}
+
+/* Textos e bordas */
+html[class*="contraste-"] * {
+    color: var(--ac-texto);
+    border-color: var(--ac-texto);
+}
+html[class*="contraste-"] a { text-decoration: underline; }
+
+/* Botões e selos: fundo cheio e texto invertido.
+   O !important vence as cores fixas do global.css */
+html[class*="contraste-"] .btn-prumo,
+html[class*="contraste-"] .btn-solid,
+html[class*="contraste-"] .badge,
+html[class*="contraste-"] .btn-outline.active,
+html[class*="contraste-"] .carousel-overlay-controls button {
+    background: var(--ac-texto) !important;
+    color: var(--ac-fundo) !important;
+}
+
+html[class*="contraste-"] .carousel-icon-prev,
+html[class*="contraste-"] .carousel-icon-next {
+    background-color: var(--ac-fundo);
+}
+
+/* Foco visível para quem navega pelo teclado */
+html[class*="contraste-"] :focus-visible {
+    outline: 3px solid var(--ac-texto);
+    outline-offset: 2px;
+}

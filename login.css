@@ -1,0 +1,5 @@
+/* 1 coluna no celular, 2 a partir de 768px */
+.login-grid { display: grid; gap: 2rem; grid-template-columns: 1fr; }
+@media (min-width: 768px) {
+    .login-grid { grid-template-columns: repeat(2, 1fr); }
+}
