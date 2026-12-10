@@ -1,0 +1,12 @@
+.lista-prestadoras { display: grid; gap: 1rem; grid-template-columns: 1fr; }
+
+/* Ponto de quebra 1: a partir de 768px (tablet) */
+@media (min-width: 768px) {
+    .lista-prestadoras { grid-template-columns: repeat(2, 1fr); }
+}
+/* Ponto de quebra 2: a partir de 1024px (desktop) */
+@media (min-width: 1024px) {
+    .lista-prestadoras { grid-template-columns: repeat(3, 1fr); }
+}
+.prestadora h2 { font-size: 1.25rem; }
+
